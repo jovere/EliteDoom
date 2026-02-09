@@ -25,7 +25,7 @@
 
 // Enables dehacked support ('-deh')
 
-#undef FEATURE_DEHACKED
+#define FEATURE_DEHACKED 1
 
 // Enables multiplayer support (network games)
 
